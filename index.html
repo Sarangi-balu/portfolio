@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sarangi Balu A — Java Full Stack Developer</title>
+  <meta name="description" content="Professional developer portfolio — projects, skills, and resume." />
+  <style>
+    :root{--accent:#0b76ef;--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;margin:0;background:linear-gradient(180deg,#071024 0%, #071022 100%);color:#e6eef6;line-height:1.5}
+    .container{max-width:1000px;margin:36px auto;padding:20px}
+    header{display:flex;gap:20px;align-items:center}
+   /* .avatar{width:110px;height:110px;border-radius:16px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:36px;color:white;flex:0 0 110px;box-shadow:0 6px 24px rgba(7,14,30,.6)}*/
+    .avatar img {
+  width:110px;
+  height:150px;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+  box-shadow: 0 4px 16px rgba(7,14,30,.6);
+}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin:6px 0 0}
+
+    /* Layout */
+    main{display:grid;grid-template-columns:1fr 320px;gap:22px;margin-top:26px}
+    .card{background:rgba(255,255,255,0.02);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,.6)}
+
+    /* About */
+    .about h2{margin-top:0}
+    .cta{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:8px;background:var(--accent);color:white;text-decoration:none}
+
+    /* Skills */
+    .skill{margin:12px 0}
+    .skill .label{display:flex;justify-content:space-between;font-size:14px;color:var(--muted)}
+    .bar{height:10px;background:rgba(255,255,255,0.06);border-radius:999px;margin-top:6px;overflow:hidden}
+    .bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#7c3aed);border-radius:999px}
+
+    /* Projects */
+    .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .project{padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.015),transparent);border:1px solid rgba(255,255,255,0.03)}
+    .project h3{margin:0 0 6px}
+    .tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{font-size:12px;padding:6px 8px;border-radius:6px;background:rgba(255,255,255,0.03);color:var(--muted)}
+
+    /* Resume */
+    .resume-title{display:flex;justify-content:space-between;align-items:center}
+    .resume{margin-top:12px}
+    .resume h3{margin:8px 0}
+    .resume-section{margin-bottom:12px}
+
+    footer{grid-column:1/-1;margin-top:20px;text-align:center;color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width:980px){main{grid-template-columns:1fr} .projects-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <!--<div class="avatar">SBA</div>-->
+      <div class="avatar">
+      <img src="profile.jpeg" alt="Sarangi Balu A" />
+      </div>
+      <div>
+        <h1>Sarangi Balu A</h1>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+          <strong>Java Full Stack Developer</strong>
+          <span style="color:var(--muted)">•</span>
+          <span style="color:var(--muted)">Java • Spring Boot • Flutter • Cloud</span>
+        </div>
+        <p class="lead">Crafting dependable backend systems and engaging web and mobile app experiences. Open to remote opportunities.</p>
+        <div style="margin-top:12px;display:flex;gap:10px;align-items:center">
+          <a href="#contact" class="cta">Contact</a>
+          <a href="#resume" class="cta" style="background:transparent;border:1px solid rgba(255,255,255,0.06)">View Resume</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card about">
+          <h2>About</h2>
+          <p>Seasoned Full Stack Developer with 8+ years of expertise in building robust web and mobile applications. Proficient in Java, Spring Boot, Angular, Flutter, and microservices-based architecture. Specialized in RESTful API development, database optimization, and cloud solutions (AWS, Docker). Experienced in leading cross-functional teams and delivering impactful products in healthcare, logistics, and service sectors. My goal is to design innovative, scalable, and user-centric solutions while continuously growing as a technical leader and contributing to impactful projects.</p>
+          <p>Currently: Driving technology and strategy at <em> Diviso Softech (Palakkad) as Co-founder</em>. Previously: Proud to have contributed to Bytatech as a Software Engineer.</p>
+          <p style="color:var(--muted);margin-top:10px">I enjoy collaborating with teams to build clean and efficient solutions in healthcare, logistics, and service domains. I’m passionate about mentoring others and continuously learning new technologies.</p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>Projects</h2>
+          <div class="projects-grid" id="projects">
+            <!-- Project 1 -->
+            <article class="project">
+              <h3>Greashoppe</h3>
+              <p style="color:var(--muted);margin:6px 0">A logistics and e-commerce platform built using Spring Boot and Flutter for seamless vendor and customer interaction.</p>
+              <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Flutter</span><span class="tag">MySQL</span></div>
+              <!--<div style="margin-top:10px"><a href="#" style="text-decoration:none;color:var(--accent)">View on GitHub →</a></div> -->
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project">
+              <h3>Oneemo</h3>
+              <p style="color:var(--muted);margin:6px 0">A cross-platform delivery tracking and automation app using Camunda BPM and Kafka for event-driven workflow.</p>
+              <div class="tags"><span class="tag">Kafka</span><span class="tag">Camunda</span><span class="tag">Microservices</span></div>
+              <!--<div style="margin-top:10px"><a href="#" style="text-decoration:none;color:var(--accent)">Live demo →</a></div>-->
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project">
+              <h3>Ayos Healthcare</h3>
+              <p style="color:var(--muted);margin:6px 0">Hospital management platform using Angular, Ionic, and Spring Boot to enhance digital healthcare workflows.</p>
+              <div class="tags"><span class="tag">Angular</span><span class="tag">Spring Boot</span><span class="tag">Ionic</span></div>
+              <!--<div style="margin-top:10px"><a href="#" style="text-decoration:none;color:var(--accent)">Read case study →</a></div>-->
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project">
+              <h3>Portfolio Site</h3>
+              <p style="color:var(--muted);margin:6px 0">This site — single file, responsive, and easy to deploy to GitHub Pages.</p>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+              <div style="margin-top:10px"><a href="#" style="text-decoration:none;color:var(--accent)">Source →</a></div>
+            </article>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px" id="skills">
+          <h2>Skills</h2>
+          <div class="skill">
+            <div class="label"><span>Java / Spring</span><span>90%</span></div>
+            <div class="bar"><i style="width:90%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="label"><span>Flutter / Frontend</span><span>80%</span></div>
+            <div class="bar"><i style="width:80%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="label"><span>Cloud & DevOps</span><span>75%</span></div>
+            <div class="bar"><i style="width:75%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="label"><span>System Design</span><span>85%</span></div>
+            <div class="bar"><i style="width:85%"></i></div>
+          </div>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card" id="resume">
+          <div class="resume-title">
+            <h2>Resume</h2>
+            <div>
+             <a href="Sarangi-Resume.pdf" target="_blank" style="padding:8px 10px;border-radius:8px;background:var(--accent);border:none;color:white;cursor:pointer;text-decoration:none;
+          display:inline-block;">Download</a>
+
+            </div>
+          </div>
+
+          <div class="resume" id="resumeContent">
+            <h3>Sarangi Balu A</h3>
+            <div style="color:var(--muted);font-size:14px">Java Full Stack Developer — Thrissur • sarangibalua@gmail.com • github.com/Sarangi-balu</div>
+
+            <div class="resume-section">
+              <strong>Experience</strong>
+              <div style="margin-top:6px"><em> Cofounder — Diviso Softtech</em><br/><small style="color:var(--muted)">Aug 2023 — Present</small>
+                <ul style="margin:6px 0 0;color:var(--muted)">
+                  <li>Led the design and development of logistics platforms like Greashoppe and Oneemo.</li>
+                  <li>Built cross-platform apps using Spring Boot, Flutter, Ionic, Kafka, and Camunda BPM.</li>
+                  <li>Added real-time data and reports using WebSockets and JasperReports.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="resume-section">
+              <strong>Education</strong>
+              <div style="color:var(--muted);margin-top:6px">B.Tech in Computer Science — Calicut University</div>
+            </div>
+
+            <div class="resume-section">
+             <strong>Technical Skills</strong>
+            <ul style="color:var(--muted);margin-top:6px">
+            <li><strong>Languages:</strong> Java, JavaScript, TypeScript, Dart</li>
+            <li><strong>Frameworks:</strong> Spring Boot, Hibernate, Angular, Ionic, Flutter</li>
+            <li><strong>Databases:</strong> MySQL, PostgreSQL, Elasticsearch</li>
+            <li><strong>Tools:</strong> Docker, Kubernetes, AWS, Jenkins, Git, Jira</li>
+            <li><strong>Testing & Others:</strong> JUnit, Mockito, JasperReports, Kafka, Camunda BPM, WebSockets, LDAP</li>
+            </ul>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="card" style="margin-top:16px" id="contact">
+          <h2>Contact</h2>
+          <p style="color:var(--muted);margin-top:6px">Prefer email? <a href="mailto:john@example.com" style="color:var(--accent)">sarangibalua@gmail.com</a></p>
+          
+          <p style="color:var(--muted);margin-top:6px">Phone: <a href="tel:7012752234" style="color:var(--accent)">+91 7012752234</a></p>
+          <p style="color:var(--muted);margin-top:6px">Location: Chavakkad, Kerala, India</p>
+          <p style="color:var(--muted);font-size:14px;margin-top:12px">Links</p>
+          <p style="display:flex;gap:8px;flex-wrap:wrap;margin:6px 0">
+            <a href="https://github.com/Sarangi-balu" style="color:var(--accent)">GitHub</a>
+            <a href="www.linkedin.com/in/sarangi-balu-a-b33231363" style="color:var(--accent)">LinkedIn</a>
+          </p>
+        </div>
+      </aside>
+
+      <footer>
+        <!--Built with ❤️ — Replace the content with your information and push this file to a GitHub repo to publish via GitHub Pages.-->
+      </footer>
+    </main>
+  </div>
+
+ 
+
+</body>
+</html>
